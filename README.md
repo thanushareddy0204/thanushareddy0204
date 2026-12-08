@@ -34,6 +34,14 @@ I'm passionate about building practical applications, exploring emerging technol
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanushareddy0204&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
+### 📈 Contribution Activity
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=thanushareddy0204&theme=tokyo-night&hide_border=true)
+
+### 📈 Contribution Activity
+
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=thanushareddy0204&theme=tokyo-night&hide_border=true)](https://github.com/thanushareddy0204)
+
 ### 🚀 Featured Projects
 
 **1. Ask Campiko – Smart Campus Management Copilot**
